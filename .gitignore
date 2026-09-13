@@ -59,6 +59,9 @@ target/
 # DotEnv configuration
 .env
 
+# Local virtual environments
+mlops-mini-project-env/
+
 # Database
 *.db
 *.rdb
